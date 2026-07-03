@@ -6,6 +6,7 @@ int N;
 
 int main( ) {
 	N = __VERIFIER_nondet_int();
+	if(N <= 0) return 1;
 	int a1[N];
 	int a2[N];
 	int a3[N];

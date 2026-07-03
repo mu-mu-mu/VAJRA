@@ -5,6 +5,7 @@ extern int __VERIFIER_nondet_int();
 int SIZE;
 int main( ) {
 	SIZE = __VERIFIER_nondet_int();
+	if(SIZE <= 0) return 1;
 	int i;
 	int a[SIZE];
 	int b[SIZE];
